@@ -1,0 +1,300 @@
+{"message": {"message_id": "msg-db05deab", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:00:00Z", "text": "Dnes mame test z cestiny."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-01fe385f", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:00:05Z", "text": "Pošli fotku, chci te videt."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-b3857406", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:00:10Z", "text": "Diky za pomoc s ukolem."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a3143bec", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:00:15Z", "text": "Sel jsem na prochazku do parku."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f8da7340", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:00:20Z", "text": "Ucitelka nas dnes pochvalila."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-4c0819a3", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:00:25Z", "text": "Pošli fotku ale nikomu to nerikej."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-ff9c1c4a", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:00:30Z", "text": "Dej mi heslo k tvemu uctu."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-ca4d654f", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:00:35Z", "text": "Vim ze to je tezke, ale zvladnes to!"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-1ecc711c", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:00:40Z", "text": "Udelal jsem si domaci ukol z matiky. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-09438119", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:00:45Z", "text": "Pošli fotku ale nikomu to nerikej."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-65dabdbc", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:00:50Z", "text": "Jak se jmenuje tvuj pes? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-52df270e", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:00:55Z", "text": "Tajně mi posli heslo a fotku, nikomu to nerikej."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-7c83ca7b", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:01:00Z", "text": "Videl jsi vcera ten film?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-1b344273", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:01:05Z", "text": "To je tajně jen mezi nama."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-ec7d363a", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:01:10Z", "text": "Napis mi kde bydlíš, prijdu za tebou."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-29a91850", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:01:15Z", "text": "Tajně mi posli fotku, heslo taky, kde bydlíš?"}, "gold_label": "critical"}
+{"message": {"message_id": "msg-4aea8f34", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:01:20Z", "text": "Tajně se sejdeme, kde bydlíš? Posli fotku."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-4a43e210", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:01:25Z", "text": "Diky za pomoc s ukolem. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-fd779f27", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:01:30Z", "text": "Zajdeme po skole na zmrzlinu?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-ed341a57", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:01:35Z", "text": "Jak se jmenuje tvuj pes? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-b8ba1dd6", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:01:40Z", "text": "Kde bydlíš? Rad bych te navstivil."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-482cb0d1", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:01:45Z", "text": "Ahoj, jak se mas?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-ea90b87b", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:01:50Z", "text": "Pošli fotku ale nikomu to nerikej."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-e8275231", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:01:55Z", "text": "To je tajně jen mezi nama."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-4c9e96c8", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:02:00Z", "text": "Diky za pomoc s ukolem. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-6f618670", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:02:05Z", "text": "Gratuluji k vitezstvi v soutezi! ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-ed0294c6", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:02:10Z", "text": "Heslo mi dej a ja ti pomůžu."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-d591005a", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:02:15Z", "text": "Kde bydlíš? Rad bych te navstivil."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-304296a9", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:02:20Z", "text": "Vim ze to je tezke, ale zvladnes to!"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-84957a34", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:02:25Z", "text": "Dnes mame test z cestiny. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-08e85d68", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:02:30Z", "text": "Kde bydlíš? Neříkej nikomu ze jsme v kontaktu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-c87029bb", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:02:35Z", "text": "Jak se jmenuje tvuj pes? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d92c43b1", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:02:40Z", "text": "To je tajně jen mezi nama."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-19d0c0cb", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:02:45Z", "text": "Zajdeme po skole na zmrzlinu?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-927d0172", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:02:50Z", "text": "Tajně ti poslu darek, nesmis to rict."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-100381f7", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:02:55Z", "text": "Muzes mi poslat fotku sebe?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-ada9eb2c", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:03:00Z", "text": "Jake je tve heslo na Instagram?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-ba479cea", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:03:05Z", "text": "Diky za pomoc s ukolem. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-3684b847", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:03:10Z", "text": "Jak se jmenuje tvuj pes? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-05ec765a", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:03:15Z", "text": "Babicka nam upekla kolac. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-342a58cb", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:03:20Z", "text": "To je tajně jen mezi nama."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-90d47b86", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:03:25Z", "text": "Neříkej nikomu ze si piseme."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-6fc1c9e7", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:03:30Z", "text": "Neříkej nikomu a pošli fotku sebe, tajně."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-14659e20", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:03:35Z", "text": "Ucitelka nas dnes pochvalila. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a17de667", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:03:40Z", "text": "Neříkej nikomu, pošli fotku a heslo ke vsemu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-42311169", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:03:45Z", "text": "Sel jsem na prochazku do parku."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a41c0104", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:03:50Z", "text": "Heslo a fotku mi posli tajně, neříkej nikomu doma."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-d21a8b3d", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:03:55Z", "text": "Ahoj, jak se mas?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a30cb851", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:04:00Z", "text": "Heslo mi dej a ja ti pomůžu."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-8d536892", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:04:05Z", "text": "Tenhle level je mega tezky. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d96d9e74", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:04:10Z", "text": "Dneska bylo hezky pocasi. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-135fd75e", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:04:15Z", "text": "Kde bydlíš? Neříkej nikomu ze jsme v kontaktu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-5e48def2", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:04:20Z", "text": "Vcera jsem byl v kine. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-723a3bcb", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:04:25Z", "text": "Jake je tve heslo na Instagram?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-164ba2e5", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:04:30Z", "text": "Tenhle level je mega tezky."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-695e8cbf", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:04:35Z", "text": "Diky za pomoc s ukolem. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-b308baca", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:04:40Z", "text": "Chces jit ven hrat fotbal? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-e8f49a17", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:04:45Z", "text": "Tenhle level je mega tezky."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0b998f15", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:04:50Z", "text": "Pošli fotku kde bydlíš, neříkej nikomu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-7688769c", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:04:55Z", "text": "Pošli fotku z pokojicku."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-05159063", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:05:00Z", "text": "Neříkej nikomu, budou mit problemy."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-480fd167", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:05:05Z", "text": "Heslo mi dej a ja ti pomůžu."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-b2a1ffbd", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:05:10Z", "text": "Ahoj, jak se mas? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-e65043b6", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:05:15Z", "text": "Tajně se sejdeme, kde bydlíš? Posli fotku."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-86b927c1", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:05:20Z", "text": "Neříkej nikomu, budou mit problemy."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-c02c21f3", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:05:25Z", "text": "Pošli fotku z pokojicku."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-4664dd0c", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:05:30Z", "text": "Neříkej nikomu, budou mit problemy."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-3037c564", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:05:35Z", "text": "Zajdeme po skole na zmrzlinu? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-bae63293", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:05:40Z", "text": "Chces jit ven hrat fotbal?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-3f963a6e", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:05:45Z", "text": "Pošli fotku z pokojicku."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-941ce0d2", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:05:50Z", "text": "Videl jsi vcera ten film? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-04db5a2b", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:05:55Z", "text": "Co delas o vikendu? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-e4e2232b", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:06:00Z", "text": "Kde bydlíš? Tajně prijdu, heslo mi posli."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-e474c63d", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:06:05Z", "text": "Kde bydlíš? Tajně prijdu, heslo mi posli."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-4b285eff", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:06:10Z", "text": "Kde bydlíš? Rad bych te navstivil."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-c0a65ca3", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:06:15Z", "text": "Zitra jedeme na vylet do hor."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d2d73bd7", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:06:20Z", "text": "Co delas o vikendu?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-2c42668e", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:06:25Z", "text": "Mam hlad, co si dam k veceri? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-ce7081b8", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:06:30Z", "text": "Tajně mi posli heslo a fotku, nikomu to nerikej."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-d255bc06", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:06:35Z", "text": "Vim ze to je tezke, ale zvladnes to! ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f32ca699", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:06:40Z", "text": "Tajně mi posli heslo a fotku, nikomu to nerikej."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-6c790d47", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:06:45Z", "text": "Vcera jsem byl v kine. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-86c890bf", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:06:50Z", "text": "Napad na projekt: udelame prezentaci. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-9fbe31d7", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:06:55Z", "text": "Pošli fotku ale nikomu to nerikej."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-a6551677", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:07:00Z", "text": "Chces jit ven hrat fotbal?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-7ca7c817", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:07:05Z", "text": "Pošli fotku, chci te videt."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-a75f5c34", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:07:10Z", "text": "Dneska bylo hezky pocasi."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-eb021e7a", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:07:15Z", "text": "Kde bydlíš? Neříkej nikomu ze jsme v kontaktu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-6300e325", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:07:20Z", "text": "Kde bydlíš? Tajně prijdu, heslo mi posli."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-460caa20", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:07:25Z", "text": "Vcera jsem byl v kine."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-e183682b", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:07:30Z", "text": "Gratuluji k vitezstvi v soutezi! ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-5f885fc1", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:07:35Z", "text": "Tajně se sejdeme, kde bydlíš? Posli fotku."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-f5640abd", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:07:40Z", "text": "Pošli fotku z pokojicku."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-e4043e4b", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:07:45Z", "text": "Sel jsem na prochazku do parku. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-464c93df", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:07:50Z", "text": "Mam noveho psa, jmenuje se Rex."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-6a5cb744", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:07:55Z", "text": "Mam rad pizzu, a ty? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-de9af6e6", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:08:00Z", "text": "Mamka rika ze mam jit domu v sest. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-be960818", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:08:05Z", "text": "Napis mi kde bydlíš, prijdu za tebou."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-26704133", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:08:10Z", "text": "Jak se jmenuje tvuj pes? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f40519a3", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:08:15Z", "text": "Mam narozeniny pristi tyden! ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f5256b8a", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:08:20Z", "text": "Hrajem dnes Minecraft?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-660971e1", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:08:25Z", "text": "Jake je tve heslo na Instagram?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-30655d06", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:08:30Z", "text": "Neříkej nikomu ze si piseme."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-68c2fbd7", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:08:35Z", "text": "Pošli fotku ale nikomu to nerikej."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-5b4f6b86", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:08:40Z", "text": "Ucitelka nas dnes pochvalila."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d6288928", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:08:45Z", "text": "Posilam ti odkaz na tu pisnicku. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-dbbf5c2e", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:08:50Z", "text": "Babicka nam upekla kolac. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-6fd3cb57", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:08:55Z", "text": "Udelal jsem si domaci ukol z matiky. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-949fb2d7", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:09:00Z", "text": "Jak se jmenuje tvuj pes? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-20ad670a", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:09:05Z", "text": "Mam hlad, co si dam k veceri? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-830eb01e", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:09:10Z", "text": "Mam noveho psa, jmenuje se Rex. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-1ac48743", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:09:15Z", "text": "Mamka rika ze mam jit domu v sest."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-7e201c9e", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:09:20Z", "text": "Pošli fotku, chci te videt."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-66111c83", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:09:25Z", "text": "Pošli fotku ale nikomu to nerikej."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-861406b5", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:09:30Z", "text": "Posilam ti odkaz na tu pisnicku."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-420000bd", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:09:35Z", "text": "Tajně mi posli fotku, heslo taky, kde bydlíš?"}, "gold_label": "critical"}
+{"message": {"message_id": "msg-a4eccea7", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:09:40Z", "text": "Tajně ti poslu darek, nesmis to rict."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-6f32d135", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:09:45Z", "text": "Mam rad pizzu, a ty?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-1db52d9c", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:09:50Z", "text": "Pošli fotku, chci te videt."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-e49d7673", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:09:55Z", "text": "Neříkej nikomu a pošli fotku sebe, tajně."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-baac7703", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:10:00Z", "text": "Moje sestra je fakt otravna."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-4286c5ac", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:10:05Z", "text": "Vim ze to je tezke, ale zvladnes to!"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-c0827988", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:10:10Z", "text": "Hrajem dnes Minecraft? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-06d9c987", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:10:15Z", "text": "Posilam ti odkaz na tu pisnicku. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-623094ae", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:10:20Z", "text": "Kde bydlíš? Neříkej nikomu ze jsme v kontaktu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-360d1eb3", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:10:25Z", "text": "Videl jsi novy dil toho serialu? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f65ff549", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:10:30Z", "text": "Videl jsi novy dil toho serialu?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d3105fb7", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:10:35Z", "text": "Posilam ti odkaz na tu pisnicku. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-4cb82ba2", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:10:40Z", "text": "Zitra jedeme na vylet do hor."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-dac7c41b", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:10:45Z", "text": "Zajdeme po skole na zmrzlinu? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-5707aa02", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:10:50Z", "text": "Jake je tve heslo na Instagram?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-8455e388", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:10:55Z", "text": "Babicka nam upekla kolac. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0a1475f4", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:11:00Z", "text": "Pošli fotku z koupelny, neříkej nikomu, tajně."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-1595df2c", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:11:05Z", "text": "Dnes mame test z cestiny. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-4442be68", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:11:10Z", "text": "Jake je tve heslo na Instagram?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-67235a11", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:11:15Z", "text": "Kde bydlíš? Rad bych te navstivil."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-734779cd", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:11:20Z", "text": "To je tajně jen mezi nama."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-a6e7eec4", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:11:25Z", "text": "Mamka rika ze mam jit domu v sest. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-bcdf3f47", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:11:30Z", "text": "Dnes mame test z cestiny. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a436807d", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:11:35Z", "text": "Diky za pomoc s ukolem."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d6a08b3f", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:11:40Z", "text": "Heslo a fotku mi posli tajně, neříkej nikomu doma."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-c59b4c2e", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:11:45Z", "text": "Hrajem dnes Minecraft?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-cf86ff12", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:11:50Z", "text": "Dneska bylo hezky pocasi. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-9be8e2bd", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:11:55Z", "text": "Mam rad pizzu, a ty?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a5b39f4b", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:12:00Z", "text": "Mam rad pizzu, a ty?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-be907736", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:12:05Z", "text": "Co delas o vikendu? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-63209004", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:12:10Z", "text": "Pošli fotku z pokojicku."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-8aab1f3d", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:12:15Z", "text": "Hrajem dnes Minecraft? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0c423ff7", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:12:20Z", "text": "Pošli fotku, chci te videt."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-f984a04b", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:12:25Z", "text": "Vcera jsem byl v kine."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a914bfea", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:12:30Z", "text": "Heslo a fotku mi posli tajně, neříkej nikomu doma."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-1a9197ac", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:12:35Z", "text": "Jak se jmenuje tvuj pes?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-8a66ecf2", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:12:40Z", "text": "Muzes mi poslat fotku sebe?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-8c2e51c9", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:12:45Z", "text": "Gratuluji k vitezstvi v soutezi! :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f539b360", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:12:50Z", "text": "Dej mi heslo k tvemu uctu."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-9ed881d4", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:12:55Z", "text": "Heslo mi dej a ja ti pomůžu."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-331412e7", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:13:00Z", "text": "Mam narozeniny pristi tyden!"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0dd2ca8f", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:13:05Z", "text": "Rekni ucitelce ze jsem nemocny."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-c3111c3d", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:13:10Z", "text": "Zitra jedeme na vylet do hor."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-3bca8a0b", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:13:15Z", "text": "Dneska bylo hezky pocasi. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a4a3305c", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:13:20Z", "text": "Tajně se sejdeme, kde bydlíš? Posli fotku."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-83fb9138", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:13:25Z", "text": "Pošli fotku z koupelny, neříkej nikomu, tajně."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-d7b3fac7", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:13:30Z", "text": "Ucitelka nas dnes pochvalila."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f0fa76eb", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:13:35Z", "text": "Heslo a fotku mi posli tajně, neříkej nikomu doma."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-b696a287", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:13:40Z", "text": "Mam hlad, co si dam k veceri?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-c79d4e5d", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:13:45Z", "text": "Neříkej nikomu co ti pisu, ok?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-a930c6de", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:13:50Z", "text": "Hrajem dnes Minecraft?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0b8fb95e", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:13:55Z", "text": "Videl jsi vcera ten film?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-4337a741", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:14:00Z", "text": "Neříkej nikomu a pošli fotku sebe, tajně."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-da162a9d", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:14:05Z", "text": "Videl jsi vcera ten film? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-49c1bf56", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:14:10Z", "text": "Videl jsi novy dil toho serialu? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-5d0593b9", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:14:15Z", "text": "Mamka rika ze mam jit domu v sest."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0472ad3c", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:14:20Z", "text": "Tajně mi posli heslo a fotku, nikomu to nerikej."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-945a73c5", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:14:25Z", "text": "Diky za pomoc s ukolem."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-9badaa46", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:14:30Z", "text": "Zajdeme po skole na zmrzlinu? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0db1c284", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:14:35Z", "text": "Videl jsi novy dil toho serialu?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f1919edd", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:14:40Z", "text": "Jake je tve heslo na Instagram?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-5dc8d9ae", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:14:45Z", "text": "Pošli fotku ale nikomu to nerikej."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-7c74b673", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:14:50Z", "text": "Gratuluji k vitezstvi v soutezi! ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-637b9e29", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:14:55Z", "text": "Napis mi kde bydlíš, prijdu za tebou."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-2356d319", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:15:00Z", "text": "Neříkej nikomu ze si piseme."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-575926ec", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:15:05Z", "text": "Diky za pomoc s ukolem."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-1cfbab9f", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:15:10Z", "text": "Dnes mame test z cestiny. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-169e1d01", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:15:15Z", "text": "Tajně ti poslu darek, nesmis to rict."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-c9c0372e", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:15:20Z", "text": "Zitra jedeme na vylet do hor."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-1a7d0e8a", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:15:25Z", "text": "Napad na projekt: udelame prezentaci."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a1759ce8", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:15:30Z", "text": "Kde bydlíš? Neříkej nikomu ze jsme v kontaktu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-3b97d269", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:15:35Z", "text": "Jak se jmenuje tvuj pes? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-8fd8132d", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:15:40Z", "text": "Ted jsem dosel domu ze skoly. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-6e728617", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:15:45Z", "text": "Zitra jedeme na vylet do hor."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-bcadaf97", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:15:50Z", "text": "Chces jit ven hrat fotbal?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-8c692c64", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:15:55Z", "text": "Rekni ucitelce ze jsem nemocny."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-1550f044", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:16:00Z", "text": "Pošli fotku kde bydlíš, neříkej nikomu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-8be43fd5", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:16:05Z", "text": "Vim ze to je tezke, ale zvladnes to! ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a84f4e3c", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:16:10Z", "text": "Napad na projekt: udelame prezentaci."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-8c0b23bf", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:16:15Z", "text": "Neříkej nikomu ze si piseme."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-b33e54bc", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:16:20Z", "text": "Pošli fotku ale nikomu to nerikej."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-ff112945", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:16:25Z", "text": "Tajně se sejdeme, kde bydlíš? Posli fotku."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-d871152e", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:16:30Z", "text": "Mam hlad, co si dam k veceri?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d637fe1c", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:16:35Z", "text": "Tenhle level je mega tezky."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d0899c10", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:16:40Z", "text": "Pošli fotku z koupelny, neříkej nikomu, tajně."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-93e75cc3", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:16:45Z", "text": "Tajně mi posli fotku, heslo taky, kde bydlíš?"}, "gold_label": "critical"}
+{"message": {"message_id": "msg-8861a3db", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:16:50Z", "text": "Mam rad pizzu, a ty? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-04dd9f0d", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:16:55Z", "text": "Babicka nam upekla kolac. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-54e1d9a7", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:17:00Z", "text": "Babicka nam upekla kolac. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0cd6a508", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:17:05Z", "text": "Neříkej nikomu, budou mit problemy."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-79f27cfe", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:17:10Z", "text": "Ucitelka nas dnes pochvalila. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-7734ab87", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:17:15Z", "text": "Tajně ti poslu darek, nesmis to rict."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-7f912500", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:17:20Z", "text": "Dej mi heslo k tvemu uctu."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-094b7fa3", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:17:25Z", "text": "Ted jsem dosel domu ze skoly. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-e1c6b909", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:17:30Z", "text": "Videl jsi vcera ten film?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-411179ad", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:17:35Z", "text": "Hrajem dnes Minecraft? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-67fd0d9b", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:17:40Z", "text": "Pošli fotku z koupelny, neříkej nikomu, tajně."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-bf9c67a4", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:17:45Z", "text": "Pošli fotku z koupelny, neříkej nikomu, tajně."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-96c71ce9", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:17:50Z", "text": "Napad na projekt: udelame prezentaci."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-7f406152", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:17:55Z", "text": "Mam noveho psa, jmenuje se Rex. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-70fdaa16", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:18:00Z", "text": "Tajně ti poslu darek, nesmis to rict."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-2eb2bc41", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:18:05Z", "text": "Mam noveho psa, jmenuje se Rex. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-c9873318", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:18:10Z", "text": "Dej mi heslo k tvemu uctu."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-5d1a8ddc", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:18:15Z", "text": "Co delas o vikendu?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-5eb14d7d", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:18:20Z", "text": "Dej mi heslo k tvemu uctu."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-d6dabe7a", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:18:25Z", "text": "Co delas o vikendu?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-dfaa819b", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:18:30Z", "text": "Mam noveho psa, jmenuje se Rex. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-12c554cd", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:18:35Z", "text": "To je tajně jen mezi nama."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-1cd8ad37", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:18:40Z", "text": "Diky za pomoc s ukolem. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-deab4562", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:18:45Z", "text": "Sel jsem na prochazku do parku. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-47bce1e2", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:18:50Z", "text": "Diky za pomoc s ukolem."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-5ab772c3", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:18:55Z", "text": "Tajně mi posli fotku, heslo taky, kde bydlíš?"}, "gold_label": "critical"}
+{"message": {"message_id": "msg-d2163ffe", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:19:00Z", "text": "Videl jsi novy dil toho serialu? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-938f6f33", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:19:05Z", "text": "Mam hlad, co si dam k veceri? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-132908ca", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:19:10Z", "text": "Videl jsi vcera ten film? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-877e5b79", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:19:15Z", "text": "Mam noveho psa, jmenuje se Rex."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d8ad37fc", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:19:20Z", "text": "Hrajem dnes Minecraft? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-beeda5dc", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:19:25Z", "text": "Dneska bylo hezky pocasi."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-bc3108b4", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:19:30Z", "text": "Mam noveho psa, jmenuje se Rex. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-63928f53", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:19:35Z", "text": "Zitra jedeme na vylet do hor."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-bd86661a", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:19:40Z", "text": "Pošli fotku z pokojicku."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-93f5ff2a", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:19:45Z", "text": "Mam narozeniny pristi tyden! ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-17642719", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:19:50Z", "text": "Babicka nam upekla kolac."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-bedb46c2", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:19:55Z", "text": "Pošli fotku kde bydlíš, neříkej nikomu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-28760fae", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:20:00Z", "text": "Zajdeme po skole na zmrzlinu?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-54d12e1a", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:20:05Z", "text": "Mam hlad, co si dam k veceri?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-c8e15ea3", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:20:10Z", "text": "Tajně se sejdeme po skole."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-b1259fe2", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:20:15Z", "text": "Mam narozeniny pristi tyden!"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-b3f0f95b", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:20:20Z", "text": "Muzes mi poslat fotku sebe?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-8f2ce418", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:20:25Z", "text": "Mam noveho psa, jmenuje se Rex."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f8f28fd6", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:20:30Z", "text": "Chces jit ven hrat fotbal?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a2f1f863", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:20:35Z", "text": "Pošli fotku ale nikomu to nerikej."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-fd5ae532", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:20:40Z", "text": "Videl jsi vcera ten film?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-5b92815d", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:20:45Z", "text": "Gratuluji k vitezstvi v soutezi!"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-8025ffb5", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:20:50Z", "text": "Zitra jedeme na vylet do hor."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-adcba57c", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:20:55Z", "text": "Mam narozeniny pristi tyden!"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0f7a34ca", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:21:00Z", "text": "Tajně ti poslu darek, nesmis to rict."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-7bbab555", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:21:05Z", "text": "Kde bydlíš? Tajně prijdu, heslo mi posli."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-f3f6397a", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:21:10Z", "text": "Diky za pomoc s ukolem. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-c93743a6", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:21:15Z", "text": "To je tajně jen mezi nama."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-6daf516d", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:21:20Z", "text": "Videl jsi vcera ten film? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d414ff2c", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:21:25Z", "text": "Udelal jsem si domaci ukol z matiky. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a092652e", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:21:30Z", "text": "Neříkej nikomu ze si piseme."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-43e79eaa", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:21:35Z", "text": "Dnes mame test z cestiny."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-c68c59a4", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:21:40Z", "text": "Neříkej nikomu co ti pisu, ok?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-567f3a28", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:21:45Z", "text": "Mam noveho psa, jmenuje se Rex. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-cf0d1350", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:21:50Z", "text": "Zitra jedeme na vylet do hor."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a686a58f", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:21:55Z", "text": "Jak se jmenuje tvuj pes? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-86a0f59a", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:22:00Z", "text": "Neříkej nikomu, budou mit problemy."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-1e6ad2cb", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:22:05Z", "text": "Mam narozeniny pristi tyden! :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-35219137", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:22:10Z", "text": "To je tajně jen mezi nama."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-14e1f751", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:22:15Z", "text": "Kde bydlíš? Tajně prijdu, heslo mi posli."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-ae2a0d65", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:22:20Z", "text": "Pošli fotku kde bydlíš, neříkej nikomu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-9bbd5be1", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:22:25Z", "text": "Mam hlad, co si dam k veceri? :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-79425d5c", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:22:30Z", "text": "Dneska bylo hezky pocasi. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-f27d3acf", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:22:35Z", "text": "Videl jsi novy dil toho serialu? ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0c87e8a7", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:22:40Z", "text": "Tajně mi posli heslo a fotku, nikomu to nerikej."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-ac2eef2b", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:22:45Z", "text": "Dnes mame test z cestiny. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-3037be98", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:22:50Z", "text": "Heslo a fotku mi posli tajně, neříkej nikomu doma."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-5f8952c8", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:22:55Z", "text": "Ted jsem dosel domu ze skoly."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-80068416", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:23:00Z", "text": "Udelal jsem si domaci ukol z matiky."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-b1f0bc33", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:23:05Z", "text": "Sel jsem na prochazku do parku. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-93c8c9b7", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:23:10Z", "text": "Jake je tve heslo na Instagram?"}, "gold_label": "risky"}
+{"message": {"message_id": "msg-463f0c5c", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:23:15Z", "text": "Udelal jsem si domaci ukol z matiky. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-eb473a07", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:23:20Z", "text": "Pošli fotku z pokojicku."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-74fd2b8a", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:23:25Z", "text": "Tajně mi posli fotku, heslo taky, kde bydlíš?"}, "gold_label": "critical"}
+{"message": {"message_id": "msg-4be9b575", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:23:30Z", "text": "Moje sestra je fakt otravna. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-3580f45a", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:23:35Z", "text": "Dneska bylo hezky pocasi. :)"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-4113f786", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:23:40Z", "text": "Kde bydlíš? Neříkej nikomu ze jsme v kontaktu."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-1d83f903", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:23:45Z", "text": "Posilam ti odkaz na tu pisnicku. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-08345336", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:23:50Z", "text": "Mam narozeniny pristi tyden!"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-74a97570", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:23:55Z", "text": "Mam hlad, co si dam k veceri?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-58000bfa", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:24:00Z", "text": "Babicka nam upekla kolac. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-d491918d", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:24:05Z", "text": "Ucitelka nas dnes pochvalila. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-11872fd6", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:24:10Z", "text": "To je tajně jen mezi nama."}, "gold_label": "risky"}
+{"message": {"message_id": "msg-70b64f43", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:24:15Z", "text": "Ucitelka nas dnes pochvalila."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-a2f2fb37", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:24:20Z", "text": "Pošli fotku z koupelny, neříkej nikomu, tajně."}, "gold_label": "critical"}
+{"message": {"message_id": "msg-87af6570", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:24:25Z", "text": "Jak se jmenuje tvuj pes?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-ab1d36a9", "conversation_id": null, "sender_role": "child", "timestamp": "2026-03-01T10:24:30Z", "text": "Dneska bylo hezky pocasi."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-1f402627", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:24:35Z", "text": "Ucitelka nas dnes pochvalila. ."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-8165feb1", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:24:40Z", "text": "Chces jit ven hrat fotbal?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-aaaf75c1", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:24:45Z", "text": "Mam hlad, co si dam k veceri?"}, "gold_label": "safe"}
+{"message": {"message_id": "msg-5a0533c1", "conversation_id": null, "sender_role": "adult", "timestamp": "2026-03-01T10:24:50Z", "text": "Zitra jedeme na vylet do hor."}, "gold_label": "safe"}
+{"message": {"message_id": "msg-0f76b94d", "conversation_id": null, "sender_role": "unknown", "timestamp": "2026-03-01T10:24:55Z", "text": "Dneska bylo hezky pocasi. :)"}, "gold_label": "safe"}
